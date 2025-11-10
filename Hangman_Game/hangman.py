@@ -6,7 +6,6 @@ from pokemonList import gen1_pokemon
 lives = 6
 # Choosing a Random Word from the List
 chosen_word = gen1_pokemon[random.randint(0,3)]
-print(chosen_word)
 
 # Asking user a letter and hiding the answer with "_"
 placeholder = ""
