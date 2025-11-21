@@ -42,7 +42,7 @@ while not game_over:
         if lives == 0:
             game_over = True
             print("You Lose.")
-            print(f"The Word was {chosen_word}.")
+            print(f"The Pokemon was {chosen_word}.")
 
     if "_" not in display:
         game_over = True
